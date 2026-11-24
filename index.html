@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>校园活动海报墙</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 顶部导航栏 -->
+    <header class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">🎨 校园活动海报墙</h1>
+            <p class="subtitle">发现精彩校园活动，不错过每一个瞬间</p>
+        </div>
+    </header>
+
+    <!-- 筛选标签栏 -->
+    <nav class="filter-bar">
+        <div class="filter-container">
+            <button class="filter-btn active" data-category="all">全部</button>
+            <button class="filter-btn" data-category="文艺演出">🎭 文艺演出</button>
+            <button class="filter-btn" data-category="体育赛事">🏅 体育赛事</button>
+            <button class="filter-btn" data-category="学术讲座">📚 学术讲座</button>
+            <button class="filter-btn" data-category="社团活动">🌟 社团活动</button>
+            <button class="filter-btn" data-category="节日庆典">🎉 节日庆典</button>
+        </div>
+    </nav>
+
+    <!-- 海报瀑布流区域 -->
+    <main class="main-content">
+        <div class="masonry" id="posterGrid"></div>
+        <div class="empty-state" id="emptyState" style="display:none;">
+            <p>📭 该分类下暂无活动海报</p>
+        </div>
+    </main>
+
+    <!-- 分页导航 -->
+    <footer class="pagination" id="pagination"></footer>
+
+    <!-- 详情模态框 -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="modal">
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-content" id="modalContent"></div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
