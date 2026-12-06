@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="520" viewBox="0 0 400 520" role="img" aria-label="社团文化海报 动漫社Cosplay夜">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5f6d"/><stop offset="1" stop-color="#ffc371"/></linearGradient></defs>
+  <rect width="400" height="520" fill="url(#bg)"/>
+  <circle cx="360" cy="96" r="120" fill="#ffffff" opacity="0.08"/><circle cx="26" cy="370" r="140" fill="#ffffff" opacity="0.06"/><circle cx="336" cy="450" r="66" fill="#ffffff" opacity="0.12"/>
+  <rect x="14" y="14" width="372" height="492" rx="20" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="22" y="22" width="356" height="476" rx="15" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1"/>
+  <rect x="34" y="34" width="88" height="30" rx="15" fill="#000000" opacity="0.25"/>
+  <text x="78.0" y="54" fill="#ffffff" font-size="15" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">社团文化</text>
+  <rect x="296" y="34" width="70" height="52" rx="12" fill="#000000" opacity="0.28"/>
+  <text x="331" y="68" fill="#ffffff" font-size="22" font-weight="bold" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">10.30</text>
+  <g transform="translate(200.0,182)"><g><path d="M 0.0 -86.0 L 22.7 -25.3 L 87.5 -22.4 L 36.7 17.9 L 54.1 80.4 L 0.0 44.6 L -54.1 80.4 L -36.7 17.9 L -87.5 -22.4 L -22.7 -25.3 Z" fill="#ffffff"/><path d="M 0.0 -86.0 L 22.7 -25.3 L 87.5 -22.4 L 36.7 17.9 L 54.1 80.4 L 0.0 44.6 L -54.1 80.4 L -36.7 17.9 L -87.5 -22.4 L -22.7 -25.3 Z" fill="#ffffff" opacity="0.14"/>
+<path d="M -58.0 -84.0 L -51.1 -67.5 L -33.3 -66.0 L -46.9 -54.4 L -42.7 -37.0 L -58.0 -46.3 L -73.3 -37.0 L -69.1 -54.4 L -82.7 -66.0 L -64.9 -67.5 Z" fill="#ffffff" opacity="0.8"/><path d="M 66.0 -64.0 L 70.8 -52.6 L 83.1 -51.6 L 73.7 -43.5 L 76.6 -31.4 L 66.0 -37.9 L 55.4 -31.4 L 58.3 -43.5 L 48.9 -51.6 L 61.2 -52.6 Z" fill="#ffffff" opacity="0.7"/></g></g>
+  <rect x="24" y="314" width="352" height="182" rx="16" fill="#000000" opacity="0.22"/>
+  <text x="200.0" y="390" fill="#ffffff" font-size="46" font-weight="800" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle" letter-spacing="2">动漫社</text>
+  <text x="200.0" y="440" fill="#ffffff" font-size="46" font-weight="800" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle" letter-spacing="2">Cosplay夜</text>
+  <line x1="140.0" y1="452" x2="260.0" y2="452" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <text x="200.0" y="476" fill="#ffffff" fill-opacity="0.92" font-size="17" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">次元之约 · 闪耀登场</text>
+  <text x="200.0" y="504" fill="#ffffff" fill-opacity="0.6" font-size="12" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle" letter-spacing="3">QINGHE · CAMPUS</text>
+</svg>

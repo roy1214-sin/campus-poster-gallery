@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="学术科技海报 数学建模讲座">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#000428"/><stop offset="1" stop-color="#004e92"/></linearGradient></defs>
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <circle cx="360" cy="96" r="120" fill="#ffffff" opacity="0.08"/><circle cx="26" cy="450" r="140" fill="#ffffff" opacity="0.06"/><circle cx="336" cy="530" r="66" fill="#00e0ff" opacity="0.12"/>
+  <rect x="14" y="14" width="372" height="572" rx="20" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="22" y="22" width="356" height="556" rx="15" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1"/>
+  <rect x="34" y="34" width="88" height="30" rx="15" fill="#000000" opacity="0.25"/>
+  <text x="78.0" y="54" fill="#ffffff" font-size="15" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">学术科技</text>
+  <rect x="296" y="34" width="70" height="52" rx="12" fill="#000000" opacity="0.28"/>
+  <text x="331" y="68" fill="#ffffff" font-size="22" font-weight="bold" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">12.10</text>
+  <g transform="translate(200.0,210)"><g fill="#00e0ff" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-weight="bold">
+<text x="-52" y="-40" font-size="72">&#8721;</text><text x="42" y="-6" font-size="66">&#8730;</text>
+<text x="-18" y="70" font-size="54">&#960;</text><text x="52" y="64" font-size="48">&#8747;</text><text x="-78" y="52" font-size="46">&#8734;</text></g></g>
+  <rect x="24" y="394" width="352" height="182" rx="16" fill="#000000" opacity="0.22"/>
+  <text x="200.0" y="470" fill="#ffffff" font-size="46" font-weight="800" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle" letter-spacing="2">数学</text>
+  <text x="200.0" y="520" fill="#ffffff" font-size="46" font-weight="800" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle" letter-spacing="2">建模讲座</text>
+  <line x1="140.0" y1="532" x2="260.0" y2="532" stroke="#00e0ff" stroke-width="3" stroke-linecap="round"/>
+  <text x="200.0" y="556" fill="#ffffff" fill-opacity="0.92" font-size="17" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">逻辑之美 · 数造未来</text>
+  <text x="200.0" y="584" fill="#ffffff" fill-opacity="0.6" font-size="12" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle" letter-spacing="3">QINGHE · CAMPUS</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="560" viewBox="0 0 400 560" role="img" aria-label="社团文化海报 摄影社作品展">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8e2de2"/><stop offset="1" stop-color="#4a00e0"/></linearGradient></defs>
+  <rect width="400" height="560" fill="url(#bg)"/>
+  <circle cx="360" cy="96" r="120" fill="#ffffff" opacity="0.08"/><circle cx="26" cy="410" r="140" fill="#ffffff" opacity="0.06"/><circle cx="336" cy="490" r="66" fill="#ffd6ff" opacity="0.12"/>
+  <rect x="14" y="14" width="372" height="532" rx="20" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="22" y="22" width="356" height="516" rx="15" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1"/>
+  <rect x="34" y="34" width="88" height="30" rx="15" fill="#000000" opacity="0.25"/>
+  <text x="78.0" y="54" fill="#ffffff" font-size="15" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">社团文化</text>
+  <rect x="296" y="34" width="70" height="52" rx="12" fill="#000000" opacity="0.28"/>
+  <text x="331" y="68" fill="#ffffff" font-size="22" font-weight="bold" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">10.12</text>
+  <g transform="translate(200.0,196)"><g>
+<rect x="-94" y="-50" width="188" height="120" rx="20" fill="#ffd6ff"/><rect x="-38" y="-76" width="76" height="30" rx="8" fill="#ffd6ff"/>
+<circle cx="0" cy="12" r="46" fill="#ffffff" opacity="0.9"/><circle cx="0" cy="12" r="30" fill="#ffd6ff"/><circle cx="0" cy="12" r="16" fill="#ffffff" opacity="0.85"/>
+<circle cx="64" cy="-24" r="8" fill="#ffffff" opacity="0.85"/>
+</g></g>
+  <rect x="24" y="354" width="352" height="182" rx="16" fill="#000000" opacity="0.22"/>
+  <text x="200.0" y="430" fill="#ffffff" font-size="46" font-weight="800" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle" letter-spacing="2">摄影社</text>
+  <text x="200.0" y="480" fill="#ffffff" font-size="46" font-weight="800" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle" letter-spacing="2">作品展</text>
+  <line x1="140.0" y1="492" x2="260.0" y2="492" stroke="#ffd6ff" stroke-width="3" stroke-linecap="round"/>
+  <text x="200.0" y="516" fill="#ffffff" fill-opacity="0.92" font-size="17" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">定格光影 · 记录美好</text>
+  <text x="200.0" y="544" fill="#ffffff" fill-opacity="0.6" font-size="12" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle" letter-spacing="3">QINGHE · CAMPUS</text>
+</svg>

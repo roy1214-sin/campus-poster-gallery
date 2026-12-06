@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="520" viewBox="0 0 400 520" role="img" aria-label="志愿公益海报 无偿献血公益行">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eb3349"/><stop offset="1" stop-color="#f45c43"/></linearGradient></defs>
+  <rect width="400" height="520" fill="url(#bg)"/>
+  <circle cx="360" cy="96" r="120" fill="#ffffff" opacity="0.08"/><circle cx="26" cy="370" r="140" fill="#ffffff" opacity="0.06"/><circle cx="336" cy="450" r="66" fill="#ffe1e1" opacity="0.12"/>
+  <rect x="14" y="14" width="372" height="492" rx="20" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="22" y="22" width="356" height="476" rx="15" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1"/>
+  <rect x="34" y="34" width="88" height="30" rx="15" fill="#000000" opacity="0.25"/>
+  <text x="78.0" y="54" fill="#ffffff" font-size="15" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">志愿公益</text>
+  <rect x="296" y="34" width="70" height="52" rx="12" fill="#000000" opacity="0.28"/>
+  <text x="331" y="68" fill="#ffffff" font-size="22" font-weight="bold" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">06.14</text>
+  <g transform="translate(200.0,182)"><g><path d="M0 -98 C-40 -30 -70 6 -70 44 a70 70 0 0 0 140 0 C70 6 40 -30 0 -98 Z" fill="#ffe1e1"/>
+<path d="M-30 24 a34 34 0 0 0 14 40" fill="none" stroke="#ffffff" stroke-width="9" stroke-linecap="round" opacity="0.55"/></g></g>
+  <rect x="24" y="314" width="352" height="182" rx="16" fill="#000000" opacity="0.22"/>
+  <text x="200.0" y="390" fill="#ffffff" font-size="46" font-weight="800" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle" letter-spacing="2">无偿</text>
+  <text x="200.0" y="440" fill="#ffffff" font-size="46" font-weight="800" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle" letter-spacing="2">献血公益行</text>
+  <line x1="140.0" y1="452" x2="260.0" y2="452" stroke="#ffe1e1" stroke-width="3" stroke-linecap="round"/>
+  <text x="200.0" y="476" fill="#ffffff" fill-opacity="0.92" font-size="17" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">热血接力 · 生命同行</text>
+  <text x="200.0" y="504" fill="#ffffff" fill-opacity="0.6" font-size="12" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle" letter-spacing="3">QINGHE · CAMPUS</text>
+</svg>

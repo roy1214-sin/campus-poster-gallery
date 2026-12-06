@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="560" viewBox="0 0 400 560" role="img" aria-label="体育运动海报 绿茵足球联赛">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#11998e"/><stop offset="1" stop-color="#38ef7d"/></linearGradient></defs>
+  <rect width="400" height="560" fill="url(#bg)"/>
+  <circle cx="360" cy="96" r="120" fill="#ffffff" opacity="0.08"/><circle cx="26" cy="410" r="140" fill="#ffffff" opacity="0.06"/><circle cx="336" cy="490" r="66" fill="#ffffff" opacity="0.12"/>
+  <rect x="14" y="14" width="372" height="532" rx="20" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="22" y="22" width="356" height="516" rx="15" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1"/>
+  <rect x="34" y="34" width="88" height="30" rx="15" fill="#000000" opacity="0.25"/>
+  <text x="78.0" y="54" fill="#ffffff" font-size="15" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">体育运动</text>
+  <rect x="296" y="34" width="70" height="52" rx="12" fill="#000000" opacity="0.28"/>
+  <text x="331" y="68" fill="#ffffff" font-size="22" font-weight="bold" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">09.28</text>
+  <g transform="translate(200.0,196)"><g><circle cx="0" cy="0" r="92" fill="#ffffff"/><circle cx="0" cy="0" r="92" fill="none" stroke="#2b2b2b" stroke-width="4"/>
+<path d="M 0.0 -40.0 L 11.8 -16.2 L 38.0 -12.4 L 19.0 6.2 L 23.5 32.4 L 0.0 20.0 L -23.5 32.4 L -19.0 6.2 L -38.0 -12.4 L -11.8 -16.2 Z" fill="#2b2b2b"/>
+<g stroke="#2b2b2b" stroke-width="4" fill="none"><path d="M0 -40 L0 -92"/><path d="M38 -12 L92 -12"/><path d="M23 32 L58 78"/><path d="M-38 -12 L-92 -12"/><path d="M-23 32 L-58 78"/></g>
+<circle cx="0" cy="0" r="92" fill="#ffffff" opacity="0.18"/></g></g>
+  <rect x="24" y="354" width="352" height="182" rx="16" fill="#000000" opacity="0.22"/>
+  <text x="200.0" y="430" fill="#ffffff" font-size="46" font-weight="800" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle" letter-spacing="2">绿茵</text>
+  <text x="200.0" y="480" fill="#ffffff" font-size="46" font-weight="800" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle" letter-spacing="2">足球联赛</text>
+  <line x1="140.0" y1="492" x2="260.0" y2="492" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <text x="200.0" y="516" fill="#ffffff" fill-opacity="0.92" font-size="17" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">驰骋绿茵 · 全力以赴</text>
+  <text x="200.0" y="544" fill="#ffffff" fill-opacity="0.6" font-size="12" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle" letter-spacing="3">QINGHE · CAMPUS</text>
+</svg>

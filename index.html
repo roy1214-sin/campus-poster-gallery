@@ -1,51 +1,111 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>校园活动海报墙</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="青禾 · 校园海报集——集中展示校园节日与主题活动，每一场热爱，都值得被看见。">
+  <title>青禾 · 校园海报集</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <!-- 顶部导航栏 -->
-    <header class="navbar">
-        <div class="nav-container">
-            <h1 class="logo">🎨 校园活动海报墙</h1>
-            <p class="subtitle">发现精彩校园活动，不错过每一个瞬间</p>
-        </div>
-    </header>
+<body id="top">
+  <a class="skip-link" href="#events">跳到活动列表</a>
 
-    <!-- 筛选标签栏 -->
-    <nav class="filter-bar">
-        <div class="filter-container">
-            <button class="filter-btn active" data-category="all">全部</button>
-            <button class="filter-btn" data-category="文艺演出">🎭 文艺演出</button>
-            <button class="filter-btn" data-category="体育赛事">🏅 体育赛事</button>
-            <button class="filter-btn" data-category="学术讲座">📚 学术讲座</button>
-            <button class="filter-btn" data-category="社团活动">🌟 社团活动</button>
-            <button class="filter-btn" data-category="节日庆典">🎉 节日庆典</button>
-        </div>
-    </nav>
-
-    <!-- 海报瀑布流区域 -->
-    <main class="main-content">
-        <div class="masonry" id="posterGrid"></div>
-        <div class="empty-state" id="emptyState" style="display:none;">
-            <p>📭 该分类下暂无活动海报</p>
-        </div>
-    </main>
-
-    <!-- 分页导航 -->
-    <footer class="pagination" id="pagination"></footer>
-
-    <!-- 详情模态框 -->
-    <div class="modal-overlay" id="modalOverlay">
-        <div class="modal" id="modal">
-            <button class="modal-close" id="modalClose">&times;</button>
-            <div class="modal-content" id="modalContent"></div>
-        </div>
+  <header class="site-header">
+    <div class="wrap nav-inner">
+      <a class="brand" href="#top" aria-label="青禾校园海报集 首页">
+        <span class="brand-mark" aria-hidden="true">青</span>
+        <span class="brand-name">青禾<span class="brand-dot">·</span>校园海报集</span>
+      </a>
+      <nav class="nav-links" aria-label="主导航">
+        <a href="#top">首页</a>
+        <a href="#events">全部活动</a>
+        <a href="#about">关于</a>
+      </nav>
     </div>
+  </header>
 
-    <script src="app.js"></script>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">QINGHE · CAMPUS POSTER GALLERY</p>
+          <h1 class="hero-title">每一场<span class="hl">热爱</span>，<br>都值得被看见。</h1>
+          <p class="hero-sub">青禾汇集校园节日与主题活动，用一张张海报，记录属于我们的青春现场。</p>
+          <div class="stats" role="group" aria-label="站点概览">
+            <div class="stat">
+              <span class="stat-num"><span id="statTotal">18</span><small>场</small></span>
+              <span class="stat-label">校园活动</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num"><span id="statMonth">—</span><small>场</small></span>
+              <span class="stat-label">本月活动</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num"><span id="statCat">6</span><small>类</small></span>
+              <span class="stat-label">活动类别</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-collage" aria-hidden="true">
+          <img class="hp hp-a" src="assets/posters/poster-07.svg" alt="" loading="lazy">
+          <img class="hp hp-b" src="assets/posters/poster-01.svg" alt="" loading="lazy">
+          <img class="hp hp-c" src="assets/posters/poster-16.svg" alt="" loading="lazy">
+        </div>
+      </div>
+    </section>
+
+    <section class="events-section wrap" id="events" aria-labelledby="eventsTitle">
+      <div class="section-head">
+        <h2 id="eventsTitle">活动浏览</h2>
+        <p class="section-sub">按分类筛选或搜索关键词，找到属于你的心动现场</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/>
+            <line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <input id="searchInput" type="search" placeholder="搜索活动名称、地点或关键词…" aria-label="搜索活动" autocomplete="off">
+          <button id="searchClear" class="search-clear" type="button" hidden aria-label="清除搜索">×</button>
+        </div>
+        <div class="filters" id="filters" role="group" aria-label="按分类筛选"></div>
+      </div>
+
+      <p class="result-count" id="resultCount" role="status" aria-live="polite"></p>
+
+      <div class="gallery" id="gallery"></div>
+
+      <div class="empty-state" id="emptyState" hidden>
+        <svg viewBox="0 0 24 24" width="46" height="46" aria-hidden="true">
+          <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="1.8"/>
+          <line x1="16.5" y1="16.5" x2="21" y2="21" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <p class="empty-title">没有找到符合条件的活动</p>
+        <p class="empty-sub">换个关键词或分类试试吧</p>
+        <button id="clearFilters" class="btn-reset" type="button">清除筛选条件</button>
+      </div>
+
+      <nav class="pagination" id="pagination" aria-label="分页导航"></nav>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="about">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">青禾 · 校园海报集</div>
+      <p class="footer-desc">用一张张海报，记录属于我们的青春现场。纯前端静态站点，离线可用，无需安装依赖。</p>
+      <p class="footer-copy">© 2026 青禾校园海报集 · 校园活动示例站</p>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-mask" id="modalMask"></div>
+    <div class="modal-dialog" id="modalDialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalDesc">
+      <button class="modal-close" id="modalClose" type="button" aria-label="关闭详情">×</button>
+      <div class="modal-grid" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
 </body>
 </html>

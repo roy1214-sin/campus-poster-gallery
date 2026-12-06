@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="600" viewBox="0 0 400 600" role="img" aria-label="音乐艺术海报 校园歌手大赛">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff6a88"/><stop offset="1" stop-color="#ff99ac"/></linearGradient></defs>
+  <rect width="400" height="600" fill="url(#bg)"/>
+  <circle cx="360" cy="96" r="120" fill="#ffffff" opacity="0.08"/><circle cx="26" cy="450" r="140" fill="#ffffff" opacity="0.06"/><circle cx="336" cy="530" r="66" fill="#ffffff" opacity="0.12"/>
+  <rect x="14" y="14" width="372" height="572" rx="20" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="2"/>
+  <rect x="22" y="22" width="356" height="556" rx="15" fill="none" stroke="#ffffff" stroke-opacity="0.25" stroke-width="1"/>
+  <rect x="34" y="34" width="88" height="30" rx="15" fill="#000000" opacity="0.25"/>
+  <text x="78.0" y="54" fill="#ffffff" font-size="15" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">音乐艺术</text>
+  <rect x="296" y="34" width="70" height="52" rx="12" fill="#000000" opacity="0.28"/>
+  <text x="331" y="68" fill="#ffffff" font-size="22" font-weight="bold" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">04.20</text>
+  <g transform="translate(200.0,210)"><g>
+<rect x="-26" y="-92" width="52" height="96" rx="26" fill="#ffffff"/>
+<rect x="-18" y="-84" width="10" height="80" rx="5" fill="#ffffff" opacity="0.35"/>
+<path d="M-46 -6 a46 46 0 0 0 92 0" fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round"/>
+<rect x="-6" y="40" width="12" height="48" fill="#ffffff"/><rect x="-34" y="86" width="68" height="12" rx="6" fill="#ffffff"/>
+</g></g>
+  <rect x="24" y="394" width="352" height="182" rx="16" fill="#000000" opacity="0.22"/>
+  <text x="200.0" y="470" fill="#ffffff" font-size="46" font-weight="800" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle" letter-spacing="2">校园</text>
+  <text x="200.0" y="520" fill="#ffffff" font-size="46" font-weight="800" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle" letter-spacing="2">歌手大赛</text>
+  <line x1="140.0" y1="532" x2="260.0" y2="532" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  <text x="200.0" y="556" fill="#ffffff" fill-opacity="0.92" font-size="17" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle">唱响青春最强音</text>
+  <text x="200.0" y="584" fill="#ffffff" fill-opacity="0.6" font-size="12" font-family="'PingFang SC','Microsoft YaHei',sans-serif" text-anchor="middle" letter-spacing="3">QINGHE · CAMPUS</text>
+</svg>
